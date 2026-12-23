@@ -1,0 +1,8 @@
+{
+  "color": {
+    "$type": "color",
+    "stage": { "$value": "#126b46", "$description": "Verde del palco" },
+    "ticket": { "$value": "#80359f" }
+  },
+  "space": { "$type": "dimension", "stage": { "$value": "24px" } }
+}

@@ -5,7 +5,7 @@ One install gives Claude Code three things: the connection to Libretto, the help
 - **For**: people who use Claude Code and want everything together.
 - **Skip it if**: you use another client, or you only need the connection. One command is enough: see the [connection guide](https://docs.librettocms.com/start/connect-agent).
 - **You need**: Claude Code, git, macOS or Linux. A Libretto account only when you sign in.
-- **Tested with**: plugin 1.2.3, Claude Code 2.1.357.
+- **Tested with**: plugin 1.2.4, Claude Code 2.1.357.
 
 ## Install
 
@@ -13,7 +13,7 @@ Run each block from this folder.
 
 <!-- step:add -->
 ```sh
-claude plugin marketplace add 'InnestiDigital/libretto-plugins#v1.2.3'
+claude plugin marketplace add 'InnestiDigital/libretto-plugins#v1.2.4'
 claude plugin install libretto@libretti --scope project
 ```
 
@@ -22,7 +22,7 @@ Recorded result; yours can differ:
 ```text
 Adding marketplace…SSH not configured, cloning via HTTPS: https://github.com/InnestiDigital/libretto-plugins.git
 Refreshing marketplace cache (timeout: 120s)…
-Cloning repository (timeout: 120s): https://github.com/InnestiDigital/libretto-plugins.git (ref: v1.2.3)
+Cloning repository (timeout: 120s): https://github.com/InnestiDigital/libretto-plugins.git (ref: v1.2.4)
 Clone complete, validating marketplace…
 Cleaning up old marketplace cache…
 ✔ Successfully added marketplace: libretti (declared in user settings)
@@ -39,7 +39,7 @@ claude plugin details libretto@libretti | sed -n '1,/MCP servers/p'
 Expected result:
 
 ```text
-Libretto (libretto) 1.2.3
+Libretto (libretto) 1.2.4
   Description: Connects Claude Code to a Libretto site over OAuth 2.1 MCP with local file uploads and skills for editing pages, design systems, visual checks, and human-gated publishing
   Source: libretto@libretti
 

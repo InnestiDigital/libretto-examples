@@ -1,4 +1,4 @@
-libretto-files 1.2.3
+libretto-files 1.2.4
   upload_media_file · needs path
   upload_media_files · needs paths or directory
   upload_font_file · needs path, name

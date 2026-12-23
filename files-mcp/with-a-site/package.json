@@ -1,0 +1,7 @@
+{
+  "name": "libretto-files-example",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "@librettocms/files-mcp": "1.2.4" }
+}

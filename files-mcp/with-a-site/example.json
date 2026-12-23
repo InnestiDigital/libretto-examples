@@ -1,0 +1,11 @@
+{
+  "package": "@librettocms/files-mcp",
+  "version": "1.2.4",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --ignore-scripts --no-audit --no-fund > install.log\nnpm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund >> install.log\nnpx libretto-files --version", "expected": "expected/version.txt" },
+    { "id": "doctor", "run": "npx libretto-files --doctor | grep -v -e Node.js -e 'value hidden'", "expected": "expected/doctor.txt" },
+    { "id": "upload", "run": "node upload.mjs", "expected": "expected/upload.txt" },
+    { "id": "clean", "run": "rm -r node_modules install.log ../../_festival-site/node_modules" }
+  ]
+}

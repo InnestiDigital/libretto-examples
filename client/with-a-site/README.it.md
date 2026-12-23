@@ -4,7 +4,7 @@ Una piccola app web mostra il programma di un festival inventato agli indirizzi 
 
 - **Per chi**: chi ha una seconda app, uno schermo all’ingresso o una newsletter che riprende i contenuti del sito.
 - **Non ti serve se**: i visitatori usano solo il tuo sito Libretto. Il programma è già lì.
-- **Ti servono**: Node.js 22.13 o successivo. Disponibilità limitata: Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, accedi e scrivi in **Account › Segnalazioni**. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
+- **Ti servono**: Node.js 22.13 o successivo. Disponibilità limitata: Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, scrivi a [info@innestidigital.it](mailto:info@innestidigital.it) indicando l’indirizzo del tuo sito. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
 - **Provato con**: `@librettocms/client` 0.2.1, su un’installazione di Libretto per i test. Per provare il pacchetto senza un sito, usa la [prima parte](../README.it.md).
 
 <!-- step:install -->

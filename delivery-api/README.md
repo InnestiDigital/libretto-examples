@@ -4,7 +4,7 @@ The same festival programme, with plain HTTP requests and no package: the specif
 
 - **For**: developers who work in another language, or prefer no package.
 - **Skip it if**: you write JavaScript. The [client](../client/with-a-site/) does this for you.
-- **You need**: Node.js 22.13 or later for these scripts. Limited availability: Libretto turns public delivery on site by site, on request. Signed in, ask for it in **Account › Reports**. Then an administrator approves what to share in **Settings › Public delivery**.
+- **You need**: Node.js 22.13 or later for these scripts. Limited availability: Libretto turns public delivery on site by site, on request. To ask for it, write to [info@innestidigital.it](mailto:info@innestidigital.it) with your site's address. Then an administrator approves what to share in **Settings › Public delivery**.
 - **Tested with**: a Libretto installation for tests. Make the test site as the [hosted MCP example](../hosted-mcp/#before-you-start) says.
 
 The full reference is at [librettocms.com/api/v1/reference](https://librettocms.com/api/v1/reference), and the specification at [librettocms.com/api/v1/openapi.json](https://librettocms.com/api/v1/openapi.json).

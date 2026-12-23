@@ -9,7 +9,7 @@ Small, complete examples of Libretto's developer tools, all about one invented c
 | Edit a site with an agent | [hosted-mcp](hosted-mcp/) (needs a site) |
 | Connect my coding client | [create-librettocms](create-librettocms/) |
 | Install everything for Claude Code | [claude-code-plugin](claude-code-plugin/) |
-| Let my agent upload local files | [files-mcp](files-mcp/) |
+| Let my agent upload local files | [files-mcp](files-mcp/), then [with a site](files-mcp/with-a-site/) |
 | Give my agent written instructions | [agent-skills](agent-skills/), then [with a site](agent-skills/with-a-site/) |
 | Show published content in my own app | [client](client/), then [with a site](client/with-a-site/) |
 | Read published content over HTTP | [delivery-api](delivery-api/) (needs a site) |

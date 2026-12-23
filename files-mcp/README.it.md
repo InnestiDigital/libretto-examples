@@ -5,7 +5,7 @@ Il tuo agente può inviare a Libretto una foto, una cartella, un carattere o un 
 - **Per chi**: chi lavora con un agente e ha i file sul computer.
 - **Non ti serve se**: preferisci caricare i file da **Media**, o usi il [plugin per Claude Code](../claude-code-plugin/README.it.md), che lo comprende già.
 - **Cosa serve**: Node.js 18 o successivo, macOS o Linux. Per caricare: un account Libretto che può modificare il sito e un token.
-- **Provato con**: `@librettocms/files-mcp` 1.2.3.
+- **Provato con**: `@librettocms/files-mcp` 1.2.4.
 
 ## Provalo
 
@@ -13,13 +13,13 @@ Esegui ogni blocco da questa cartella.
 
 <!-- step:version -->
 ```sh
-npx --yes @librettocms/files-mcp@1.2.3 --version
+npx --yes @librettocms/files-mcp@1.2.4 --version
 ```
 
 Risultato atteso:
 
 ```text
-1.2.3
+1.2.4
 ```
 <!-- /step -->
 
@@ -27,14 +27,14 @@ Risultato atteso:
 
 <!-- step:tools -->
 ```sh
-npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.3 > /dev/null
+npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.4 > /dev/null
 node list-tools.mjs
 ```
 
 Risultato atteso:
 
 ```text
-libretto-files 1.2.3
+libretto-files 1.2.4
   upload_media_file · needs path
   upload_media_files · needs paths or directory
   upload_font_file · needs path, name
@@ -50,7 +50,7 @@ Per questo strumento l’accesso a Libretto dal browser non basta: serve un toke
 
 <!-- step:no-token -->
 ```sh
-npx --yes @librettocms/files-mcp@1.2.3 --doctor
+npx --yes @librettocms/files-mcp@1.2.4 --doctor
 ```
 
 Risultato registrato; il tuo può essere diverso:

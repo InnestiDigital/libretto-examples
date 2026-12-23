@@ -1,10 +1,10 @@
 {
   "package": "@librettocms/files-mcp",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "steps": [
-    { "id": "version", "run": "npx --yes @librettocms/files-mcp@1.2.3 --version", "expected": "expected/version.txt" },
-    { "id": "tools", "run": "npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.3 > /dev/null\nnode list-tools.mjs", "expected": "expected/tools.txt" },
-    { "id": "no-token", "run": "npx --yes @librettocms/files-mcp@1.2.3 --doctor", "exit": 1, "expected": "expected/no-token.txt", "varies": true },
+    { "id": "version", "run": "npx --yes @librettocms/files-mcp@1.2.4 --version", "expected": "expected/version.txt" },
+    { "id": "tools", "run": "npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.4 > /dev/null\nnode list-tools.mjs", "expected": "expected/tools.txt" },
+    { "id": "no-token", "run": "npx --yes @librettocms/files-mcp@1.2.4 --doctor", "exit": 1, "expected": "expected/no-token.txt", "varies": true },
     { "id": "clean", "run": "rm -rf helper" }
   ]
 }

@@ -4,7 +4,7 @@ A small web app shows the programme of an invented festival at `/en` and `/it`. 
 
 - **For**: teams with a second app, a screen in the foyer or a newsletter that repeats what the site says.
 - **Skip it if**: visitors only use your Libretto site. It already shows the programme.
-- **You need**: Node.js 22.13 or later. Limited availability: Libretto turns public delivery on site by site, on request. Signed in, ask for it in **Account › Reports**. Then an administrator approves what to share in **Settings › Public delivery**.
+- **You need**: Node.js 22.13 or later. Limited availability: Libretto turns public delivery on site by site, on request. To ask for it, write to [info@innestidigital.it](mailto:info@innestidigital.it) with your site's address. Then an administrator approves what to share in **Settings › Public delivery**.
 - **Tested with**: `@librettocms/client` 0.2.1, on a Libretto installation for tests. To try the package without a site, use the [first part](../).
 
 <!-- step:install -->

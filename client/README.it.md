@@ -5,7 +5,7 @@ Porti il programma pubblicato del festival nella tua app, nelle due lingue: elen
 - **Per chi**: chi sviluppa una seconda app, per esempio per il telefono o per lo schermo del foyer, che mostra ciò che la redazione pubblica in Libretto.
 - **Non ti serve se**: il tuo sito è già servito da Libretto e non hai altre app.
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. Per l’esempio non serve un account.
-- **Per un sito vero**: disponibilità limitata. Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, accedi e scrivi in **Account › Segnalazioni**. Poi un amministratore approva che cosa condividere. Installare il client non dà accesso.
+- **Per un sito vero**: disponibilità limitata. Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, scrivi a [info@innestidigital.it](mailto:info@innestidigital.it) indicando l’indirizzo del tuo sito. Poi un amministratore approva che cosa condividere. Installare il client non dà accesso.
 - **Provato con**: `@librettocms/client` 0.2.1, TypeScript 5.9.3.
 
 > Su npm, `@libretto/client` appartiene a un altro progetto. Il nome giusto è `@librettocms/client`.

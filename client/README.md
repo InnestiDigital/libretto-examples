@@ -5,7 +5,7 @@ You get the festival's published programme inside your own app, in both language
 - **For**: developers with a second app, such as a mobile app or a screen in the foyer, that should show what editors publish in Libretto.
 - **Skip it if**: Libretto already serves your website and you have no other app.
 - **You need**: Node.js 22.13 or later, macOS or Linux. No account for this example.
-- **For a real site**: limited availability. Libretto turns Public delivery on site by site, on request. Signed in, ask for it in **Account › Reports**. Then an administrator approves what the site shares. Installing the client gives no access.
+- **For a real site**: limited availability. Libretto turns Public delivery on site by site, on request. To ask for it, write to [info@innestidigital.it](mailto:info@innestidigital.it) with your site's address. Then an administrator approves what the site shares. Installing the client gives no access.
 - **Tested with**: `@librettocms/client` 0.2.1, TypeScript 5.9.3.
 
 > On npm, `@libretto/client` belongs to another project. The right name is `@librettocms/client`.

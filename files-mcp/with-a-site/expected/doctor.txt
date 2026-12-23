@@ -1,0 +1,3 @@
+PASS  LIBRETTO_URL: <LIBRETTO_URL>/api/mcp
+PASS  initialize: connected to <LIBRETTO_URL>/api/mcp
+PASS  site_context: token reaches 2 sites (pass siteId on tool calls)

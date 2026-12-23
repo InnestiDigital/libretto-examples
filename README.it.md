@@ -9,7 +9,7 @@ Esempi piccoli e completi degli strumenti di Libretto per chi sviluppa, tutti su
 | Modificare un sito con un agente | [hosted-mcp](hosted-mcp/README.it.md) (serve un sito) |
 | Collegare il mio client | [create-librettocms](create-librettocms/README.it.md) |
 | Installare tutto per Claude Code | [claude-code-plugin](claude-code-plugin/README.it.md) |
-| Far caricare al mio agente i file del computer | [files-mcp](files-mcp/README.it.md) |
+| Far caricare al mio agente i file del computer | [files-mcp](files-mcp/README.it.md), poi [con un sito](files-mcp/with-a-site/README.it.md) |
 | Dare istruzioni scritte al mio agente | [agent-skills](agent-skills/README.it.md), poi [con un sito](agent-skills/with-a-site/README.it.md) |
 | Mostrare i contenuti pubblicati nella mia app | [client](client/README.it.md), poi [con un sito](client/with-a-site/README.it.md) |
 | Leggere i contenuti pubblicati via HTTP | [delivery-api](delivery-api/README.it.md) (serve un sito) |

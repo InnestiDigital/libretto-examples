@@ -1,0 +1,10 @@
+1. Picture in Media: cori.jpg
+2. In the draft, Italian: true · English: true
+   Visitors see it: false
+3. Replacing it after someone else changed it: stale_revision
+   After reading again: replaced
+4. Folder: 2 uploaded
+   Sent again: 2 skipped, already in Media
+5. Font in Design: true
+6. Design file: imported · colour in the design system: true
+7. Removed. Files left: 0 · font left: false · colour left: false

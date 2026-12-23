@@ -5,7 +5,7 @@ Your agent can send a photo, a folder, a font or a design file from your compute
 - **For**: people who work with an agent and have files on their computer.
 - **Skip it if**: you are happy to upload in **Media** yourself, or you use the [Claude Code plugin](../claude-code-plugin/), which includes this helper.
 - **You need**: Node.js 18 or later, macOS or Linux. To upload: a Libretto account that can edit the site, and a token.
-- **Tested with**: `@librettocms/files-mcp` 1.2.3.
+- **Tested with**: `@librettocms/files-mcp` 1.2.4.
 
 ## Try it
 
@@ -13,13 +13,13 @@ Run each block from this folder.
 
 <!-- step:version -->
 ```sh
-npx --yes @librettocms/files-mcp@1.2.3 --version
+npx --yes @librettocms/files-mcp@1.2.4 --version
 ```
 
 Expected result:
 
 ```text
-1.2.3
+1.2.4
 ```
 <!-- /step -->
 
@@ -27,14 +27,14 @@ Expected result:
 
 <!-- step:tools -->
 ```sh
-npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.3 > /dev/null
+npm install --prefix ./helper --ignore-scripts --no-audit --no-fund @librettocms/files-mcp@1.2.4 > /dev/null
 node list-tools.mjs
 ```
 
 Expected result:
 
 ```text
-libretto-files 1.2.3
+libretto-files 1.2.4
   upload_media_file · needs path
   upload_media_files · needs paths or directory
   upload_font_file · needs path, name
@@ -50,7 +50,7 @@ Signing in to Libretto in the browser is not enough for this helper: it needs a 
 
 <!-- step:no-token -->
 ```sh
-npx --yes @librettocms/files-mcp@1.2.3 --doctor
+npx --yes @librettocms/files-mcp@1.2.4 --doctor
 ```
 
 Recorded result; yours can differ:

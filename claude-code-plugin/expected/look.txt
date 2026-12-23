@@ -1,4 +1,4 @@
-Libretto (libretto) 1.2.3
+Libretto (libretto) 1.2.4
   Description: Connects Claude Code to a Libretto site over OAuth 2.1 MCP with local file uploads and skills for editing pages, design systems, visual checks, and human-gated publishing
   Source: libretto@libretti
 

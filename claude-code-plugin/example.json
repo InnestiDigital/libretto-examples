@@ -1,11 +1,11 @@
 {
   "package": "libretto@libretti",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "prerequisites": [
     "@anthropic-ai/claude-code@2.1.357"
   ],
   "steps": [
-    { "id": "add", "run": "claude plugin marketplace add 'InnestiDigital/libretto-plugins#v1.2.3'\nclaude plugin install libretto@libretti --scope project", "expected": "expected/add.txt", "varies": true },
+    { "id": "add", "run": "claude plugin marketplace add 'InnestiDigital/libretto-plugins#v1.2.4'\nclaude plugin install libretto@libretti --scope project", "expected": "expected/add.txt", "varies": true },
     { "id": "look", "run": "claude plugin details libretto@libretti | sed -n '1,/MCP servers/p'", "expected": "expected/look.txt" },
     { "id": "connection", "run": "claude mcp list | grep plugin:libretto:libretto:", "expected": "expected/connection.txt" },
     { "id": "twice", "run": "claude mcp add --scope project --transport http libretto https://librettocms.com/api/mcp\nclaude mcp list | grep -c 'https://librettocms.com/api/mcp'", "expected": "expected/twice.txt" },
