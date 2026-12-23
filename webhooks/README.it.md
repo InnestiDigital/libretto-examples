@@ -1,15 +1,15 @@
 # Avvisa un altro sistema quando pubblichi: webhook
 
-Libretto invia un messaggio firmato quando un sito viene pubblicato. Un piccolo programma controlla chi lo ha inviato e avvia un solo aggiornamento, anche se il messaggio arriva due volte.
+Libretto invierà un messaggio firmato quando un sito viene pubblicato. Qui un piccolo programma controlla chi lo ha inviato e avvia un solo aggiornamento, anche se il messaggio arriva due volte.
 
 - **Non ancora disponibile**: è un’anteprima. Oggi il servizio pubblico di Libretto non invia webhook. L’esempio è stato eseguito nel nostro ambiente di prova.
 - **Per chi**: chi rigenera una copia, svuota una cache o pubblica un avviso dopo ogni pubblicazione.
 - **Non ti serve se**: nessun altro sistema deve sapere quando pubblichi.
-- **Cosa è stato provato**: il vero programma di invio di Libretto e un ricevente sullo stesso computer. Libretto invia solo a indirizzi HTTPS pubblici, quindi nella prova ogni richiesta è stata consegnata in locale.
+- **Cosa è stato provato**: il vero programma di invio di Libretto e un ricevente sullo stesso computer. Libretto invierà solo a indirizzi HTTPS pubblici, quindi nella prova ogni richiesta è stata consegnata in locale.
 
 ## Il ricevente
 
-[receiver.mjs](receiver.mjs) fa tre cose. Controlla la firma sui byte esatti che ha ricevuto. Risponde alla verifica che Libretto invia a un nuovo indirizzo. Ricorda l’ID di ogni evento, così un messaggio ripetuto non ha un secondo effetto.
+[receiver.mjs](receiver.mjs) fa tre cose. Controlla la firma sui byte esatti che ha ricevuto. Risponde alla verifica che Libretto invierà a un nuovo indirizzo. Ricorda l’ID di ogni evento, così un messaggio ripetuto non ha un secondo effetto.
 
 <!-- step:install -->
 ```sh
@@ -39,15 +39,15 @@ Destinations left: 0
 ```
 <!-- /step -->
 
-La prima consegna della pubblicazione riceve apposta un errore. Libretto aspetta circa dieci secondi e la invia di nuovo con lo stesso ID.
+Nella prova, la prima consegna della pubblicazione ha ricevuto apposta un errore. Libretto ha aspettato circa dieci secondi e l’ha inviata di nuovo con lo stesso ID.
 
-## Cosa non dice il messaggio di un modulo
+## Cosa non dirà il messaggio di un modulo
 
-L’avviso per un modulo dice che qualcuno ha scritto, e basta: nessuna risposta, nessuna email, nessun nome. L’ora è arrotondata al minuto. Il messaggio si legge in **Moduli**.
+L’avviso per un modulo dirà che qualcuno ha scritto, e basta: nessuna risposta, nessuna email, nessun nome. L’ora sarà senza i secondi. Il messaggio si legge in **Moduli**.
 
 ## Se il ricevente risponde 401
 
-Controlla di calcolare la firma sui byte così come arrivano, prima di leggerli come JSON, che la chiave sia decodificata dai suoi 64 caratteri e che l’orologio sia giusto: un messaggio più vecchio di cinque minuti viene rifiutato.
+Controlla di calcolare la firma sui byte così come arrivano, prima di leggerli come JSON, che la chiave sia decodificata dai suoi 64 caratteri e che l’orologio sia giusto: un messaggio più vecchio di cinque minuti va rifiutato.
 
 ## Pulizia
 

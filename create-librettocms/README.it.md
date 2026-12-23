@@ -2,7 +2,7 @@
 
 Ottieni le poche righe di configurazione che collegano il tuo client a Libretto: prima le vedi, poi decidi se scriverle. Il collegamento in sé non richiede pacchetti: se il tuo funziona già, puoi farne a meno.
 
-- **Per chi**: usa Claude Code, Codex, Cursor, VS Code o Windsurf Classic e vuole il file del progetto già pronto.
+- **Per chi**: chi usa Claude Code, Codex, Cursor, VS Code o Windsurf Classic e vuole il file del progetto già pronto.
 - **Non ti serve se**: ti basta incollare un comando o un indirizzo. Li trovi nella [guida al collegamento](https://docs.librettocms.com/it/start/connect-agent).
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. L’account Libretto serve solo al momento dell’accesso.
 - **Provato con**: `create-librettocms` 0.1.1.

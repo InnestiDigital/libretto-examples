@@ -2,7 +2,7 @@
 
 Dai testi del vecchio sito ottieni un piano per nuove pagine in bozza: una pagina per ogni contenuto, con titolo, indirizzo e paragrafi. Il convertitore funziona senza rete e non si collega mai a un sito.
 
-- **Per chi**: porta in Libretto notizie, schede degli artisti o pagine semplici e vuole leggere il risultato prima di creare qualcosa.
+- **Per chi**: chi porta in Libretto notizie, schede degli artisti o pagine semplici e vuole leggere il risultato prima di creare qualcosa.
 - **Non ti serve se**: hai solo poche pagine. Copiarle a mano è più rapido.
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. Python 3 solo per i file XML di WordPress. Nessun account.
 - **Provato con**: `libretto-migrations` 0.1.0, da GitHub. Non è su npm.
@@ -100,7 +100,7 @@ plans/webflow.json · dry_run_ops · 2 pages
 
 ## Sanity
 
-Questi contenuti sono in italiano, quindi il piano usa la descrizione del sito italiano.
+Questi contenuti sono in italiano, quindi il piano usa la descrizione del sito in italiano.
 
 <!-- step:sanity -->
 ```sh

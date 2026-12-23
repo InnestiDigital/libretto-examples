@@ -4,7 +4,7 @@ A small web app shows the programme of an invented festival at `/en` and `/it`. 
 
 - **For**: teams with a second app, a screen in the foyer or a newsletter that repeats what the site says.
 - **Skip it if**: visitors only use your Libretto site. It already shows the programme.
-- **You need**: Node.js 22.13 or later. Limited availability: Libretto turns public delivery on for a site, on request. Then an administrator approves what to share in **Settings › Public delivery**.
+- **You need**: Node.js 22.13 or later. Limited availability: Libretto turns public delivery on site by site, on request. Signed in, ask for it in **Account › Reports**. Then an administrator approves what to share in **Settings › Public delivery**.
 - **Tested with**: `@librettocms/client` 0.2.1, on a Libretto installation for tests. To try the package without a site, use the [first part](../).
 
 <!-- step:install -->
@@ -16,7 +16,7 @@ npm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund >> in
 
 ## Run it
 
-[try.mjs](try.mjs) approves the programme as an administrator would, starts [app.mjs](app.mjs), visits both languages and withdraws the approval. It works on a test installation only. On your site, a person approves in Settings, and the app needs two values: the address of Libretto and the installation ID shown there. Neither is a password.
+[try.mjs](try.mjs) approves the programme as an administrator would, starts [app.mjs](app.mjs), visits both languages and withdraws the approval. It works on a test installation only. On your site, a person approves in Settings, and the app needs two values: the origin and the installation ID shown there. Neither is a password.
 
 <!-- step:app -->
 ```sh

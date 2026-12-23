@@ -2,10 +2,10 @@
 
 Porti il programma pubblicato del festival nella tua app, nelle due lingue: elenco, dettaglio e modifiche sono già gestiti. L’esempio funziona senza rete: al posto del server risponde un piccolo sostituto.
 
-- **Per chi**: sviluppa una seconda app, per esempio per il telefono o per lo schermo del foyer, che mostra ciò che la redazione pubblica in Libretto.
+- **Per chi**: chi sviluppa una seconda app, per esempio per il telefono o per lo schermo del foyer, che mostra ciò che la redazione pubblica in Libretto.
 - **Non ti serve se**: il tuo sito è già servito da Libretto e non hai altre app.
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. Per l’esempio non serve un account.
-- **Per un sito vero**: disponibilità limitata. Libretto attiva la distribuzione pubblica sito per sito, su richiesta, poi un amministratore approva che cosa condividere. Installare il client non dà accesso.
+- **Per un sito vero**: disponibilità limitata. Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, accedi e scrivi in **Account › Segnalazioni**. Poi un amministratore approva che cosa condividere. Installare il client non dà accesso.
 - **Provato con**: `@librettocms/client` 0.2.1, TypeScript 5.9.3.
 
 > Su npm, `@libretto/client` appartiene a un altro progetto. Il nome giusto è `@librettocms/client`.
@@ -110,11 +110,11 @@ Risultato atteso:
 
 ## Con il tuo sito
 
-Togli l’opzione `fetch` e copia l’origine dell’applicazione e l’**ID installazione** da **Impostazioni › Distribuzione pubblica**. L’esempio non dimostra che un sito vero risponda, né che le bozze restino fuori: vedi [l’esempio con un sito](with-a-site/README.it.md).
+Togli l’opzione `fetch` e copia **Origine per l’SDK** e **ID installazione** da **Impostazioni › Distribuzione pubblica**. L’esempio non dimostra che un sito vero risponda, né che le bozze restino fuori: vedi [l’esempio con un sito](with-a-site/README.it.md).
 
 ## Se l’ID viene rifiutato
 
-Il nome o l’indirizzo del sito non è l’ID di installazione. Il client si ferma prima di inviare qualsiasi richiesta.
+Né il nome né l’indirizzo del sito sono l’ID installazione. Il client si ferma prima di inviare qualsiasi richiesta.
 
 <!-- step:wrong-id -->
 ```sh

@@ -4,7 +4,7 @@ Una piccola app web mostra il programma di un festival inventato agli indirizzi 
 
 - **Per chi**: chi ha una seconda app, uno schermo all’ingresso o una newsletter che riprende i contenuti del sito.
 - **Non ti serve se**: i visitatori usano solo il tuo sito Libretto. Il programma è già lì.
-- **Ti servono**: Node.js 22.13 o successivo. Disponibilità limitata: Libretto attiva la distribuzione pubblica per un sito, su richiesta. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
+- **Ti servono**: Node.js 22.13 o successivo. Disponibilità limitata: Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, accedi e scrivi in **Account › Segnalazioni**. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
 - **Provato con**: `@librettocms/client` 0.2.1, su un’installazione di Libretto per i test. Per provare il pacchetto senza un sito, usa la [prima parte](../README.it.md).
 
 <!-- step:install -->
@@ -16,7 +16,7 @@ npm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund >> in
 
 ## Avviala
 
-[try.mjs](try.mjs) approva il programma come farebbe un amministratore, avvia [app.mjs](app.mjs), visita le due lingue e toglie l’approvazione. Funziona solo su un’installazione di prova. Sul tuo sito l’approvazione la dà una persona nelle Impostazioni, e all’app servono due valori: l’indirizzo di Libretto e l’ID di installazione mostrato lì. Nessuno dei due è una password.
+[try.mjs](try.mjs) approva il programma come farebbe un amministratore, avvia [app.mjs](app.mjs), visita le due lingue e toglie l’approvazione. Funziona solo su un’installazione di prova. Sul tuo sito l’approvazione la dà una persona nelle Impostazioni, e all’app servono due valori: l’origine e l’ID installazione mostrati lì. Nessuno dei due è una password.
 
 <!-- step:app -->
 ```sh
@@ -38,7 +38,7 @@ Il festival ha anche un evento in bozza. All’app non arriva mai.
 
 ## Se l’app non trova niente
 
-`not_found` vuol dire che l’approvazione è stata tolta, o che l’ID non è quello di installazione. L’indirizzo del sito e il suo ID nell’admin qui non funzionano. Le copie già scaricate da chi legge non vengono cancellate.
+`not_found` vuol dire che l’approvazione è stata tolta, o che l’ID non è l’**ID installazione**. L’indirizzo del sito e il suo ID nell’admin qui non funzionano. Le copie già scaricate da chi legge non vengono cancellate.
 
 ## Pulizia
 

@@ -5,7 +5,7 @@ You get the festival's published programme inside your own app, in both language
 - **For**: developers with a second app, such as a mobile app or a screen in the foyer, that should show what editors publish in Libretto.
 - **Skip it if**: Libretto already serves your website and you have no other app.
 - **You need**: Node.js 22.13 or later, macOS or Linux. No account for this example.
-- **For a real site**: limited availability. Libretto turns Public delivery on per site, on request, then an administrator approves what the site shares. Installing the client gives no access.
+- **For a real site**: limited availability. Libretto turns Public delivery on site by site, on request. Signed in, ask for it in **Account › Reports**. Then an administrator approves what the site shares. Installing the client gives no access.
 - **Tested with**: `@librettocms/client` 0.2.1, TypeScript 5.9.3.
 
 > On npm, `@libretto/client` belongs to another project. The right name is `@librettocms/client`.
@@ -110,7 +110,7 @@ Expected result:
 
 ## With your own site
 
-Leave out the `fetch` option, and copy the application origin and the **Installation ID** from **Settings › Public delivery**. This example does not prove that a real site answers, or that drafts stay out: see [the example with a site](with-a-site/).
+Leave out the `fetch` option, and copy the **Origin for the SDK** and the **Installation ID** from **Settings › Public delivery**. This example does not prove that a real site answers, or that drafts stay out: see [the example with a site](with-a-site/).
 
 ## If the ID is refused
 

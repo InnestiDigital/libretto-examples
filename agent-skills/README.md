@@ -5,17 +5,17 @@ Your agent gets written instructions for seven jobs, such as editing a draft, ch
 - **For**: people whose agent supports skills, in Claude Code or another client.
 - **Skip it if**: you use the [Claude Code plugin](../claude-code-plugin/), which already includes them.
 - **You need**: Node.js 22.20 or later, git, macOS or Linux. A connection to Libretto to use them on a site.
-- **Tested with**: commit `09cd141`, installed with `skills` 1.12.2. The repository has no numbered releases.
+- **Tested with**: commit `c5e54fb`, installed with `skills` 1.12.2. The repository has no numbered releases.
 
 Skills give no new permission: your agent can do what your account allows, as before.
 
 ## Install
 
-Run each block from this folder. For another client, change `claude-code`.
+Run each block from this folder. For another client, change `claude-code`. The long code after `#` is the version tested here: leave out `#` and the code for the newest one.
 
 <!-- step:install -->
 ```sh
-npx --yes skills@1.12.2 add https://github.com/InnestiDigital/libretto-agent-skills --skill '*' --agent claude-code --yes > install.log
+npx --yes skills@1.12.2 add https://github.com/InnestiDigital/libretto-agent-skills#c5e54fb7183ea909fe44c44811745daa08fafa34 --skill '*' --agent claude-code --yes > install.log
 ls .claude/skills
 ```
 
@@ -42,13 +42,13 @@ node -e "const { skills } = JSON.parse(require('fs').readFileSync('skills-lock.j
 Expected result:
 
 ```text
-libretto-admin-browser 09cd141
-libretto-design-system 09cd141
-libretto-editing 09cd141
-libretto-publish 09cd141
-libretto-report-issue 09cd141
-libretto-site-brief 09cd141
-libretto-visual-check 09cd141
+libretto-admin-browser c5e54fb
+libretto-design-system c5e54fb
+libretto-editing c5e54fb
+libretto-publish c5e54fb
+libretto-report-issue c5e54fb
+libretto-site-brief c5e54fb
+libretto-visual-check c5e54fb
 ```
 <!-- /step -->
 

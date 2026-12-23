@@ -5,7 +5,7 @@ Una richiesta per ogni competenza, il punto di partenza e cosa dovresti vedere a
 - **Per chi**: chi ha installato le competenze e vuole provarle su un sito di prova.
 - **Non ti serve se**: non le hai ancora installate. Parti dalla [prima parte](../README.it.md).
 - **Ti servono**: un agente con le competenze e un collegamento a Libretto. Per lo script, Node.js 22.13 o successivo. Crea il sito di prova come spiega l’[esempio del server MCP](../../hosted-mcp/README.it.md#prima-di-iniziare). Il brief richiede anche un secondo sito, vuoto, di nome Coro Laguna.
-- **Provato con**: le istruzioni al commit `09cd141`, su un’installazione di Libretto per i test. **Nessun agente ha ancora eseguito queste richieste**: le parole e le scelte del tuo agente saranno diverse.
+- **Provato con**: le istruzioni al commit `c5e54fb`, su un’installazione di Libretto per i test. **Nessun agente ha ancora eseguito queste richieste**: le parole e le scelte del tuo agente saranno diverse.
 
 <!-- step:install -->
 ```sh

@@ -1,8 +1,8 @@
 # Controlla un PDF per la stampa: pdfx4-check
 
-Prima di mandare in stampa il manifesto del festival scopri se il file ha errori, per esempio un font mancante, un riquadro di pagina sbagliato o metadati rovinati. Il controllo legge il file sul tuo computer e non lo modifica.
+Prima di mandare in stampa il manifesto del festival scopri se il file ha errori, per esempio un carattere mancante, un riquadro di pagina sbagliato o metadati danneggiati. Il controllo legge il file sul tuo computer e non lo modifica.
 
-- **Per chi**: manda in tipografia un PDF in CMYK esportato da Libretto.
+- **Per chi**: chi manda in tipografia un PDF in CMYK esportato da Libretto.
 - **Non ti serve se**: la tua tipografia controlla ogni file e ti dice che cosa correggere.
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. Nessun account.
 - **Provato con**: `pdfx4-check` 0.1.1.

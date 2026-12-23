@@ -44,7 +44,7 @@ Expected result:
 
 ## Sign in with the browser
 
-Most clients use this instead of a token. You choose the site in the browser. The script then gives the access back.
+Most clients use this instead of a token. You choose the site in the browser. The script then ends its own access.
 
 <!-- step:sign-in -->
 ```sh

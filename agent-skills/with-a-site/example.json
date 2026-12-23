@@ -1,6 +1,6 @@
 {
   "package": "libretto-agent-skills",
-  "version": "09cd141",
+  "version": "c5e54fb",
   "needs": "site",
   "steps": [
     { "id": "install", "run": "npm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },

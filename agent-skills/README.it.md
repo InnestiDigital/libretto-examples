@@ -2,20 +2,20 @@
 
 Il tuo agente riceve istruzioni scritte per sette lavori, per esempio modificare una bozza, controllare una pagina sul telefono o preparare una pubblicazione. L’esempio le installa in un progetto, controlla che siano complete e le toglie.
 
-- **Per chi**: ha un agente che supporta le competenze, in Claude Code o in un altro client.
+- **Per chi**: chi ha un agente che supporta le competenze, in Claude Code o in un altro client.
 - **Non ti servono se**: usi il [plugin per Claude Code](../claude-code-plugin/README.it.md), che le comprende già.
 - **Cosa serve**: Node.js 22.20 o successivo, git, macOS o Linux. Per usarle su un sito serve il collegamento a Libretto.
-- **Provate con**: commit `09cd141`, installato con `skills` 1.12.2. Il repository non ha versioni numerate.
+- **Provate con**: commit `c5e54fb`, installato con `skills` 1.12.2. Il repository non ha versioni numerate.
 
 Le competenze non danno nuovi permessi: l’agente può fare ciò che il tuo account consente, come prima.
 
 ## Installa
 
-Esegui ogni blocco da questa cartella. Per un altro client, cambia `claude-code`.
+Esegui ogni blocco da questa cartella. Per un altro client, cambia `claude-code`. Il codice lungo dopo `#` è la versione provata qui: togli `#` e il codice per avere la più recente.
 
 <!-- step:install -->
 ```sh
-npx --yes skills@1.12.2 add https://github.com/InnestiDigital/libretto-agent-skills --skill '*' --agent claude-code --yes > install.log
+npx --yes skills@1.12.2 add https://github.com/InnestiDigital/libretto-agent-skills#c5e54fb7183ea909fe44c44811745daa08fafa34 --skill '*' --agent claude-code --yes > install.log
 ls .claude/skills
 ```
 
@@ -42,13 +42,13 @@ node -e "const { skills } = JSON.parse(require('fs').readFileSync('skills-lock.j
 Risultato atteso:
 
 ```text
-libretto-admin-browser 09cd141
-libretto-design-system 09cd141
-libretto-editing 09cd141
-libretto-publish 09cd141
-libretto-report-issue 09cd141
-libretto-site-brief 09cd141
-libretto-visual-check 09cd141
+libretto-admin-browser c5e54fb
+libretto-design-system c5e54fb
+libretto-editing c5e54fb
+libretto-publish c5e54fb
+libretto-report-issue c5e54fb
+libretto-site-brief c5e54fb
+libretto-visual-check c5e54fb
 ```
 <!-- /step -->
 

@@ -2,7 +2,7 @@
 
 Con una sola installazione Claude Code riceve tre cose: il collegamento a Libretto, lo strumento che carica i file dal computer e sette competenze. L’esempio installa il plugin in un progetto, lo controlla e lo toglie.
 
-- **Per chi**: usa Claude Code e vuole tutto insieme.
+- **Per chi**: chi usa Claude Code e vuole tutto insieme.
 - **Non ti serve se**: usi un altro client o ti basta il collegamento. In quel caso è sufficiente un comando: vedi la [guida al collegamento](https://docs.librettocms.com/it/start/connect-agent).
 - **Cosa serve**: Claude Code, git, macOS o Linux. L’account Libretto serve solo al momento dell’accesso.
 - **Provato con**: plugin 1.2.3, Claude Code 2.1.357.

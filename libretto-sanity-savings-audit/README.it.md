@@ -2,7 +2,7 @@
 
 Ottieni il conteggio di ciò che contiene un’esportazione di Sanity e un confronto dei costi annui con Libretto, partendo dalle cifre che inserisci tu. Il risultato può essere un risparmio o un aumento: qui trovi entrambi i casi.
 
-- **Per chi**: paga un progetto Sanity e sta valutando di cambiare.
+- **Per chi**: chi paga un progetto Sanity e sta valutando di cambiare.
 - **Non ti serve se**: non usi Sanity, o il costo non è il motivo per cambiare.
 - **Cosa serve**: Node.js 22.13 o successivo, macOS o Linux. Nessun account. Il confronto funziona senza rete.
 - **Provato con**: `libretto-sanity-savings-audit` 0.1.0, da GitHub. Non è su npm.
@@ -68,11 +68,11 @@ Excluded records and attribute estimates may differ from the vendor dashboard.
 ```
 <!-- /step -->
 
-Il conteggio non cambia mai il costo. Due copie di un evento possono essere entrambe lavoro utile.
+Il conteggio non cambia mai il costo. Due copie di un evento possono essere utili entrambe.
 
 ## Un risparmio
 
-Quattro postazioni a pagamento e 20 dollari di hosting al mese, a confronto con un sito pagato ogni anno.
+Quattro utenti a pagamento e 20 dollari di hosting al mese, a confronto con un sito pagato ogni anno.
 
 <!-- step:saving -->
 ```sh

@@ -4,7 +4,7 @@ L’agente di un visitatore chiede quando apre la biglietteria, riceve la rispos
 
 - **Per chi**: chi pubblica informazioni che le persone chiedono agli assistenti: orari, programmi, guide.
 - **Non ti serve se**: i contenuti sono privati, o ti basta un sito normale. Per far modificare il sito a un agente, usa il [server per la modifica](../hosted-mcp/README.it.md).
-- **Ti servono**: Node.js 22.13 o successivo e un sito pubblicato che i motori di ricerca possono indicizzare. È spento finché il proprietario del sito non seleziona **Consenti agli agenti IA di leggere le pagine pubbliche tramite MCP** in **Impostazioni › Ricerca e condivisione** e pubblica. Il Markdown funziona per ogni articolo pubblicato che lo prevede.
+- **Ti servono**: Node.js 22.13 o successivo e un sito pubblicato che i motori di ricerca possono indicizzare. L’accesso tramite MCP è spento finché il proprietario del sito non seleziona **Consenti agli agenti IA di leggere le pagine pubbliche tramite MCP** in **Impostazioni › Ricerca e condivisione** e pubblica. Il Markdown funziona per ogni articolo pubblicato che lo prevede.
 - **Provato con**: un’installazione di Libretto per i test. Crea il sito di prova come spiega l’[esempio del server MCP](../hosted-mcp/README.it.md#prima-di-iniziare).
 
 <!-- step:install -->
@@ -93,7 +93,7 @@ The draft page · 404 text/html; charset=utf-8
 ```
 <!-- /step -->
 
-Il testo della pagina porta `data-article-body`. Le pagine che non lo hanno non danno una versione Markdown.
+Il testo della pagina ha l’attributo `data-article-body`. Le pagine che non lo hanno non danno una versione Markdown.
 
 ## Disattivalo
 

@@ -5,7 +5,7 @@ One prompt for each skill, the state it starts from and what you should see at t
 - **For**: people who installed the skills and want to try them on a test site.
 - **Skip it if**: you have not installed them yet. Start from the [first part](../).
 - **You need**: an agent with the skills and a connection to Libretto. For the script, Node.js 22.13 or later. Make the test site as the [hosted MCP example](../../hosted-mcp/#before-you-start) says. The brief also needs a second, empty site called Coro Laguna.
-- **Tested with**: the instructions at commit `09cd141`, on a Libretto installation for tests. **No agent ran these prompts yet**: your agent's words and choices will differ.
+- **Tested with**: the instructions at commit `c5e54fb`, on a Libretto installation for tests. **No agent ran these prompts yet**: your agent's words and choices will differ.
 
 <!-- step:install -->
 ```sh

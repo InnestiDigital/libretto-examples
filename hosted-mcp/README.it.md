@@ -44,7 +44,7 @@ Risultato atteso:
 
 ## Accedi con il browser
 
-Quasi tutti i client usano questo accesso al posto di un token. Scegli il sito nel browser. Alla fine lo script restituisce l’accesso.
+Quasi tutti i client usano questo accesso al posto di un token. Scegli il sito nel browser. Alla fine lo script revoca il proprio accesso.
 
 <!-- step:sign-in -->
 ```sh
@@ -67,7 +67,7 @@ Un collegamento a uno o più siti scelti ha questi otto strumenti. Un collegamen
 
 ### Dove sono? `site_context`
 
-Il sito, le sue pagine e cosa può fare questa connessione.
+Il sito, le sue pagine e cosa può fare questo collegamento.
 
 <!-- step:site-context -->
 ```sh

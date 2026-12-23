@@ -1,10 +1,10 @@
 # Leggi i contenuti pubblicati via HTTP: l’API di distribuzione pubblica
 
-Lo stesso programma del festival, con semplici richieste HTTP e senza pacchetti: la specifica, un elenco in più parti, un evento, una rilettura che non pesa e la risposta dopo che l’approvazione è stata tolta.
+Lo stesso programma del festival, con semplici richieste HTTP e senza pacchetti: la specifica, un elenco in più parti, un evento, una seconda lettura che non scarica nulla di nuovo e la risposta dopo che l’approvazione è stata tolta.
 
 - **Per chi**: chi sviluppa in un altro linguaggio o preferisce non usare pacchetti.
 - **Non ti serve se**: scrivi in JavaScript. Il [client](../client/with-a-site/README.it.md) lo fa per te.
-- **Ti servono**: Node.js 22.13 o successivo per questi script. Disponibilità limitata: Libretto attiva la distribuzione pubblica per un sito, su richiesta. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
+- **Ti servono**: Node.js 22.13 o successivo per questi script. Disponibilità limitata: Libretto attiva la distribuzione pubblica sito per sito, su richiesta. Per chiederla, accedi e scrivi in **Account › Segnalazioni**. Poi un amministratore approva cosa condividere in **Impostazioni › Distribuzione pubblica**.
 - **Provato con**: un’installazione di Libretto per i test. Crea il sito di prova come spiega l’[esempio del server MCP](../hosted-mcp/README.it.md#prima-di-iniziare).
 
 Il riferimento completo è su [librettocms.com/api/v1/reference](https://librettocms.com/api/v1/reference), la specifica su [librettocms.com/api/v1/openapi.json](https://librettocms.com/api/v1/openapi.json).
@@ -17,7 +17,7 @@ npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > instal
 
 ## Approva
 
-Sul tuo sito lo fa una persona nelle Impostazioni: guarda l’anteprima e copia l’ID di installazione. Su un’installazione di prova ci pensa questo script:
+Sul tuo sito lo fa una persona nelle Impostazioni: guarda l’anteprima e copia l’**ID installazione**. Su un’installazione di prova ci pensa questo script:
 
 <!-- step:approve -->
 ```sh

@@ -1,8 +1,8 @@
 # Carica file dal computer: @librettocms/files-mcp
 
-Il tuo agente può inviare a Libretto una foto, una cartella, un font o un file di design dal computer, senza incollarli nella chat. L’esempio installa lo strumento ed elenca che cosa sa fare. Non carica nulla.
+Il tuo agente può inviare a Libretto una foto, una cartella, un carattere o un file di design dal computer, senza incollarli nella chat. L’esempio installa lo strumento ed elenca che cosa sa fare. Non carica nulla.
 
-- **Per chi**: lavora con un agente e ha i file sul computer.
+- **Per chi**: chi lavora con un agente e ha i file sul computer.
 - **Non ti serve se**: preferisci caricare i file da **Media**, o usi il [plugin per Claude Code](../claude-code-plugin/README.it.md), che lo comprende già.
 - **Cosa serve**: Node.js 18 o successivo, macOS o Linux. Per caricare: un account Libretto che può modificare il sito e un token.
 - **Provato con**: `@librettocms/files-mcp` 1.2.3.
@@ -42,7 +42,7 @@ libretto-files 1.2.3
 ```
 <!-- /step -->
 
-Il file caricato arriva in **Media**, tra i font del sito o nel suo design system. Mettere una foto in una pagina è una modifica separata, nella bozza.
+Il file caricato arriva in **Media**, tra i caratteri del sito o nel suo sistema di design. Mettere una foto in una pagina è una modifica separata, nella bozza.
 
 ## Se il caricamento non riesce
 
