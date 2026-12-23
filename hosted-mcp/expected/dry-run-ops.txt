@@ -1,0 +1,7 @@
+Accepted: true · dry run: true
+Would replace: 2027-06-12
+Would replace: Serata inaugurale: 12 giugno 2027
+Would replace: Opening night: 12 June 2027
+Would replace: 313b2adacab8a31d
+Would replace: Serata inaugurale: 12 giugno 2027
+Draft unchanged: true

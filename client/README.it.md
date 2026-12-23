@@ -110,7 +110,7 @@ Risultato atteso:
 
 ## Con il tuo sito
 
-Togli l’opzione `fetch` e copia l’origine dell’applicazione e l’**ID installazione** da **Impostazioni › Distribuzione pubblica**. L’esempio non dimostra che un sito vero risponda, né che le bozze restino fuori: per questo serve un sito con la distribuzione pubblica.
+Togli l’opzione `fetch` e copia l’origine dell’applicazione e l’**ID installazione** da **Impostazioni › Distribuzione pubblica**. L’esempio non dimostra che un sito vero risponda, né che le bozze restino fuori: vedi [l’esempio con un sito](with-a-site/README.it.md).
 
 ## Se l’ID viene rifiutato
 

@@ -1,0 +1,10 @@
+{
+  "package": "@librettocms/client",
+  "version": "0.2.1",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --ignore-scripts --no-audit --no-fund > install.log\nnpm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund >> install.log" },
+    { "id": "app", "run": "node try.mjs", "expected": "expected/app.txt" },
+    { "id": "clean", "run": "rm -r node_modules install.log ../../_festival-site/node_modules" }
+  ]
+}

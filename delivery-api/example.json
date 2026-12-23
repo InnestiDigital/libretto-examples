@@ -1,0 +1,11 @@
+{
+  "package": "https://librettocms.com/api/v1/openapi.json",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "approve", "run": "node ../_festival-site/public-delivery.mjs approve > installation.txt" },
+    { "id": "read", "run": "node read.mjs \"$(cat installation.txt)\"", "expected": "expected/read.txt" },
+    { "id": "withdraw", "run": "node ../_festival-site/public-delivery.mjs withdraw\nnode withdrawn.mjs \"$(cat installation.txt)\"", "expected": "expected/withdraw.txt" },
+    { "id": "clean", "run": "rm -r installation.txt install.log ../_festival-site/node_modules" }
+  ]
+}

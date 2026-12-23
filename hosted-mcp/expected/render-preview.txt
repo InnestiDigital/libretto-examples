@@ -1,0 +1,3 @@
+mobile: 390 × 844 image/jpeg saved
+desktop: 1440 × 900 image/jpeg saved
+Audit ran: true · problems: 0

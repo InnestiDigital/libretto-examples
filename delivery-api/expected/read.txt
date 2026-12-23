@@ -1,0 +1,8 @@
+OpenAPI 3.1.0, 12 addresses
+List 200: Open choir, Opening night · more to read
+List 200: Voices on the water · the end
+Event 200: Open choir · /en/programme/open-choir
+Asked again with its ETag: 304
+The draft event: 404
+A page that was not approved: 404
+The site’s address instead of the installation ID: 404

@@ -1,0 +1,5 @@
+Sites: Canto, Coro Laguna
+Languages: it, en
+Pages: Home, Programma, Orari di apertura, Voci in aria, Note interne, Area coristi, Manifesto
+Role: Administrator · may edit texts: true
+Revisions to send with the next change: true

@@ -1,0 +1,18 @@
+{
+  "package": "https://librettocms.com/api/mcp",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "change-date", "run": "node change-date.mjs", "expected": "expected/change-date.txt" },
+    { "id": "sign-in", "run": "node sign-in.mjs", "expected": "expected/sign-in.txt" },
+    { "id": "site-context", "run": "node site-context.mjs", "expected": "expected/site-context.txt" },
+    { "id": "discover-operations", "run": "node discover-operations.mjs", "expected": "expected/discover-operations.txt" },
+    { "id": "read-resources", "run": "node read-resources.mjs", "expected": "expected/read-resources.txt" },
+    { "id": "dry-run-ops", "run": "node dry-run-ops.mjs", "expected": "expected/dry-run-ops.txt" },
+    { "id": "apply-ops", "run": "node apply-ops.mjs", "expected": "expected/apply-ops.txt" },
+    { "id": "render-preview", "run": "node render-preview.mjs", "expected": "expected/render-preview.txt" },
+    { "id": "compare-reference", "run": "node compare-reference.mjs", "expected": "expected/compare-reference.txt" },
+    { "id": "report-issue", "run": "node report-issue.mjs", "expected": "expected/report-issue.txt" },
+    { "id": "clean", "run": "rm -r home-mobile.jpg home-desktop.jpg install.log ../_festival-site/node_modules" }
+  ]
+}

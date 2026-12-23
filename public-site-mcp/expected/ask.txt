@@ -1,0 +1,6 @@
+Tools: read_public_pages
+Answer: The box office is open every day from 10 am to 6 pm.
+Source: <LIBRETTO_SITE_URL>/en/opening-hours
+Finds the draft page: false
+Finds the members’ page: false
+Finds the draft event: false

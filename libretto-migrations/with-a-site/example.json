@@ -1,0 +1,13 @@
+{
+  "package": "libretto-migrations",
+  "version": "0.1.0",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "download", "run": "mkdir converter\ncd converter\ncurl -fsSLO https://github.com/InnestiDigital/libretto-migrations/releases/download/v0.1.0/libretto-draft-converter-0.1.0.tar.gz\ncurl -fsSLO https://github.com/InnestiDigital/libretto-migrations/releases/download/v0.1.0/SHA256SUMS\nshasum -a 256 -c SHA256SUMS\ntar xzf libretto-draft-converter-0.1.0.tar.gz", "expected": "expected/download.txt" },
+    { "id": "wordpress", "run": "node review.mjs > review.json\nnode converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs wp wordpress.json \"$LIBRETTO_SITE_ID\" canto-wordpress it review.json > plan.json\nnode preview.mjs plan.json", "expected": "expected/wordpress.txt" },
+    { "id": "webflow", "run": "node review.mjs > review.json\nnode converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs webflow webflow.csv \"$LIBRETTO_SITE_ID\" canto-webflow it review.json > plan.json\nnode preview.mjs plan.json", "expected": "expected/webflow.txt" },
+    { "id": "sanity", "run": "node review.mjs > review.json\nnode converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs sanity sanity.ndjson \"$LIBRETTO_SITE_ID\" canto-sanity it review.json > plan.json\nnode preview.mjs plan.json", "expected": "expected/sanity.txt" },
+    { "id": "clean", "run": "rm -r converter review.json plan.json install.log ../../_festival-site/node_modules" }
+  ]
+}

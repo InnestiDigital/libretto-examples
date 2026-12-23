@@ -1,0 +1,7 @@
+Giorno · Colour/Stage: #126b46 = #126b46
+Giorno · Colour/Title: {colour.stage} = {colour.stage}
+Giorno · Space/Stage: 24px = 24px
+Sera · Colour/Stage: #80359f = #80359f
+Sera · Colour/Title: {colour.stage} = {colour.stage}
+Sera · Space/Stage: 32px = 32px
+All the same

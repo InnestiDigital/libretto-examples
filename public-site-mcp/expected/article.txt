@@ -1,0 +1,18 @@
+
+The page · 200 text/html; charset=utf-8
+<h1>Voices in the air</h1>
+
+Markdown · 200 text/markdown; charset=utf-8
+# Voices in the air
+
+Four choirs rehearse outdoors, without microphones.
+
+
+The same address, asking for Markdown · 200 text/markdown; charset=utf-8
+# Voices in the air
+
+A page that did not opt in, as Markdown · 404 application/json
+
+The members’ page · 302 text/html
+
+The draft page · 404 text/html; charset=utf-8

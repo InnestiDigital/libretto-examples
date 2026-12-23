@@ -1,0 +1,10 @@
+{
+  "package": "Import and export",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "import", "run": "node import.mjs", "expected": "expected/import.txt" },
+    { "id": "compare", "run": "node compare.mjs", "expected": "expected/compare.txt" },
+    { "id": "clean", "run": "rm -r festival-giorno.json festival-sera.json install.log ../_festival-site/node_modules" }
+  ]
+}

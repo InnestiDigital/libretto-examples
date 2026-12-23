@@ -1,0 +1,16 @@
+{
+  "collections": [
+    {
+      "name": "Festival",
+      "modes": [
+        { "name": "Giorno", "modeId": "m:giorno" },
+        { "name": "Sera", "modeId": "m:sera" }
+      ],
+      "variables": [
+        { "id": "v:palco", "name": "Colour/Stage", "resolvedType": "COLOR", "scopes": ["ALL_SCOPES"], "valuesByMode": { "m:giorno": { "r": 0.07058823529411765, "g": 0.4196078431372549, "b": 0.27450980392156865, "a": 1 }, "m:sera": { "r": 0.5019607843137255, "g": 0.20784313725490197, "b": 0.6235294117647059, "a": 1 } } },
+        { "id": "v:testo", "name": "Colour/Title", "resolvedType": "COLOR", "scopes": ["TEXT_FILL"], "valuesByMode": { "m:giorno": { "type": "VARIABLE_ALIAS", "id": "v:palco" }, "m:sera": { "type": "VARIABLE_ALIAS", "id": "v:palco" } } },
+        { "id": "v:spazio", "name": "Space/Stage", "resolvedType": "FLOAT", "scopes": ["GAP"], "valuesByMode": { "m:giorno": 24, "m:sera": 32 } }
+      ]
+    }
+  ]
+}

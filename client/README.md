@@ -110,7 +110,7 @@ Expected result:
 
 ## With your own site
 
-Leave out the `fetch` option, and copy the application origin and the **Installation ID** from **Settings › Public delivery**. This example does not prove that a real site answers, or that drafts stay out: that needs a site with Public delivery.
+Leave out the `fetch` option, and copy the application origin and the **Installation ID** from **Settings › Public delivery**. This example does not prove that a real site answers, or that drafts stay out: see [the example with a site](with-a-site/).
 
 ## If the ID is refused
 

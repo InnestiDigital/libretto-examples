@@ -1,0 +1,4 @@
+Sign in and choose the site in your browser.
+Connected. Tools: site_context, discover_operations, read_resources, apply_ops, dry_run_ops, render_preview, compare_reference, report_issue
+Pages: Home, Programma, Orari di apertura, Voci in aria, Note interne, Area coristi, Manifesto
+Access given back. The old token now answers 401

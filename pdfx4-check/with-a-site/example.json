@@ -1,0 +1,11 @@
+{
+  "package": "pdfx4-check",
+  "version": "0.1.1",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm install --prefix ./checker --ignore-scripts --no-audit --no-fund pdfx4-check@0.1.1 > install.log\nnpm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund >> install.log" },
+    { "id": "download", "run": "node download.mjs", "expected": "expected/download.txt" },
+    { "id": "check", "run": "./checker/node_modules/.bin/pdfx4-check manifesto.pdf", "expected": "expected/check.txt" },
+    { "id": "clean", "run": "rm -r checker manifesto.pdf install.log ../../_festival-site/node_modules" }
+  ]
+}

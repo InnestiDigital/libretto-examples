@@ -1,0 +1,12 @@
+Preview: 8 changes · in the draft: 0 sets
+festival-giorno.json
+  colour.stage = #126b46
+  colour.title = {colour.stage}
+  space.stage = 24px
+festival-sera.json
+  colour.stage = #80359f
+  colour.title = {colour.stage}
+  space.stage = 32px
+Themes, as drafts: giorno, sera
+Live site changed: false
+Undone. Sets left: 0

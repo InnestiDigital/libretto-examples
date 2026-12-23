@@ -1,0 +1,13 @@
+{
+  "package": "https://librettocms.com/api/site-mcp/<slug>",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "closed", "run": "node closed.mjs", "expected": "expected/closed.txt" },
+    { "id": "on", "run": "node switch.mjs on", "expected": "expected/on.txt" },
+    { "id": "ask", "run": "node ask.mjs", "expected": "expected/ask.txt" },
+    { "id": "article", "run": "node article.mjs", "expected": "expected/article.txt" },
+    { "id": "off", "run": "node switch.mjs off\nnode closed.mjs", "expected": "expected/off.txt" },
+    { "id": "clean", "run": "rm -r install.log ../_festival-site/node_modules" }
+  ]
+}

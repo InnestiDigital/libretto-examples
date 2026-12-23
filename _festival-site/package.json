@@ -1,0 +1,7 @@
+{
+  "name": "libretto-festival-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2" }
+}

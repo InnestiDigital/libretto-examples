@@ -1,0 +1,3 @@
+Applied: true · live site moved: false
+Sent again with old revisions: stale_revision
+Undone: true

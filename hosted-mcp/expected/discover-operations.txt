@@ -1,0 +1,5 @@
+translation.set: Set or clear one translation: what one field of a page, or of a component definition, reads in one of the site's other languages.
+site.setLocales: Set the site's languages and, per language, the languages it reads before the main one when a text is missing.
+site.setMainLocale: Make another of the site's languages its main one, in one step everywhere a text lives.
+publication.publish needs the confirmation: publish
+mail.update allowed for an agent: false
