@@ -1,0 +1,11 @@
+{
+  "package": "libretto-agent-skills",
+  "version": "09cd141",
+  "steps": [
+    { "id": "install", "run": "npx --yes skills@1.12.2 add https://github.com/InnestiDigital/libretto-agent-skills --skill '*' --agent claude-code --yes > install.log\nls .claude/skills", "expected": "expected/install.txt" },
+    { "id": "version", "run": "node -e \"const { skills } = JSON.parse(require('fs').readFileSync('skills-lock.json')); for (const [name, skill] of Object.entries(skills)) console.log(name, skill.commit.slice(0, 7))\"", "expected": "expected/version.txt" },
+    { "id": "references", "run": "node check-links.mjs", "expected": "expected/references.txt" },
+    { "id": "remove-one", "run": "npx --yes skills@1.12.2 remove libretto-publish --agent claude-code --yes > remove.log\nls .claude/skills", "expected": "expected/remove-one.txt" },
+    { "id": "clean", "run": "rm -rf .claude skills-lock.json install.log remove.log" }
+  ]
+}

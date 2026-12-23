@@ -1,0 +1,15 @@
+{
+  "package": "pdfx4-check",
+  "version": "0.1.1",
+  "steps": [
+    { "id": "install", "run": "npm install --prefix ./checker --ignore-scripts --no-audit --no-fund pdfx4-check@0.1.1" },
+    { "id": "valid", "run": "./checker/node_modules/.bin/pdfx4-check canto-poster.pdf", "expected": "expected/valid.txt" },
+    { "id": "valid-json", "run": "./checker/node_modules/.bin/pdfx4-check --json canto-poster.pdf", "expected": "expected/valid.json" },
+    { "id": "break", "run": "node break-poster.mjs", "expected": "expected/break.txt" },
+    { "id": "faulty", "run": "./checker/node_modules/.bin/pdfx4-check canto-poster-faulty.pdf", "exit": 1, "expected": "expected/faulty.txt" },
+    { "id": "faulty-json", "run": "./checker/node_modules/.bin/pdfx4-check --json canto-poster-faulty.pdf", "exit": 1, "expected": "expected/faulty.json" },
+    { "id": "missing", "run": "./checker/node_modules/.bin/pdfx4-check --json poster.pdf", "exit": 2, "expected": "expected/missing.json" },
+    { "id": "wrong-intent", "run": "./checker/node_modules/.bin/pdfx4-check --intent FOGRA51 canto-poster.pdf", "exit": 1, "expected": "expected/wrong-intent.txt" },
+    { "id": "clean", "run": "rm -rf checker canto-poster-faulty.pdf" }
+  ]
+}

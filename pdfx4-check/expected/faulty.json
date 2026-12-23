@@ -1,0 +1,1 @@
+{"file":"canto-poster-faulty.pdf","intent":"FOGRA39","ok":false,"findings":[{"ruleId":"pdfx.xmpMetadata","severity":"error","message":"The metadata stream contains a character forbidden by XML 1.0"},{"ruleId":"pdfx.pageBoxes","severity":"error","message":"page must define nested TrimBox <= BleedBox <= MediaBox"}]}

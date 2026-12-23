@@ -1,0 +1,9 @@
+Libretto (libretto) 1.2.3
+  Description: Connects Claude Code to a Libretto site over OAuth 2.1 MCP with local file uploads and skills for editing pages, design systems, visual checks, and human-gated publishing
+  Source: libretto@libretti
+
+Component inventory
+  Skills (7)  libretto-admin-browser, libretto-design-system, libretto-editing, libretto-publish, libretto-report-issue, libretto-site-brief, libretto-visual-check
+  Agents (0)
+  Hooks (0)
+  MCP servers (2)  libretto, libretto-files  (tool schemas resolved at runtime; not counted)

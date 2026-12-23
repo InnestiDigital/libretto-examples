@@ -1,0 +1,3 @@
+Added HTTP MCP server libretto with URL: https://librettocms.com/api/mcp to project config
+File modified: /path/to/claude-code-plugin/.mcp.json
+2

@@ -1,0 +1,3 @@
+Target /path/to/create-librettocms/project/.cursor/mcp.json
+Already configured.
+1

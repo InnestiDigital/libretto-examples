@@ -1,0 +1,1 @@
+Audit stopped. Provide a value for --usd-per-eur.

@@ -1,0 +1,9 @@
+8 rows, 7 of content, 5 distinct documents
+saving
+  today     (4 seats × $15 + $20 hosting) × 12 = $960.00
+  Libretto  €390 × 1.10 = $429.00
+  today − Libretto = 531.00, the audit says 531.00
+increase
+  today     $20 × 12 = $240.00
+  Libretto  €149 × 12 × 1.10 = $1966.80
+  today − Libretto = -1726.80, the audit says -1726.80

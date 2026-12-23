@@ -1,0 +1,16 @@
+{
+  "package": "libretto-migrations",
+  "version": "0.1.0",
+  "steps": [
+    { "id": "download", "run": "mkdir converter plans\ncd converter\ncurl -fsSLO https://github.com/InnestiDigital/libretto-migrations/releases/download/v0.1.0/libretto-draft-converter-0.1.0.tar.gz\ncurl -fsSLO https://github.com/InnestiDigital/libretto-migrations/releases/download/v0.1.0/SHA256SUMS\nshasum -a 256 -c SHA256SUMS\ntar xzf libretto-draft-converter-0.1.0.tar.gz", "expected": "expected/download.txt" },
+    { "id": "wordpress", "run": "node converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs wp wordpress.json canto-practice-site canto-news en review.en.json > plans/wordpress.json\nnode show-plan.mjs plans/wordpress.json", "expected": "expected/wordpress.txt" },
+    { "id": "wordpress-xml", "run": "python3 converter/libretto-draft-converter-0.1.0/tools/migrations/wp-export.py wordpress.xml > plans/from-xml.json\nnode converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs wp plans/from-xml.json canto-practice-site canto-news en review.en.json > plans/wordpress-xml.json\nnode show-plan.mjs plans/wordpress-xml.json", "expected": "expected/wordpress-xml.txt" },
+    { "id": "webflow", "run": "node converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs webflow webflow.csv canto-practice-site canto-choirs en review.en.json > plans/webflow.json\nnode show-plan.mjs plans/webflow.json", "expected": "expected/webflow.txt" },
+    { "id": "sanity", "run": "node converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs sanity sanity.ndjson canto-practice-site canto-programma it review.it.json > plans/sanity.json\nnode show-plan.mjs plans/sanity.json", "expected": "expected/sanity.txt" },
+    { "id": "plan", "run": "cat plans/sanity.json", "expected": "expected/sanity-plan.json" },
+    { "id": "draft", "run": "node converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs webflow webflow-draft.csv canto-practice-site canto-choirs en review.en.json", "exit": 1, "expected": "expected/draft.txt" },
+    { "id": "taken", "run": "node converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs webflow webflow-taken.csv canto-practice-site canto-pages en review.en.json", "exit": 1, "expected": "expected/taken.txt" },
+    { "id": "fixed", "run": "sed 's/,programme,/,programme-archive,/' webflow-taken.csv > plans/renamed.csv\nnode converter/libretto-draft-converter-0.1.0/tools/migrations/prepare.mjs webflow plans/renamed.csv canto-practice-site canto-pages en review.en.json > plans/renamed.json\nnode show-plan.mjs plans/renamed.json", "expected": "expected/fixed.txt" },
+    { "id": "clean", "run": "rm -rf converter plans" }
+  ]
+}

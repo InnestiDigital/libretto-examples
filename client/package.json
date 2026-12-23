@@ -1,0 +1,12 @@
+{
+  "name": "canto-programme",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@librettocms/client": "0.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.6.0",
+    "typescript": "5.9.3"
+  }
+}

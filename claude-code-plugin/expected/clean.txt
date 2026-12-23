@@ -1,0 +1,2 @@
+✔ Successfully uninstalled plugin: libretto (scope: project)
+✔ Successfully removed marketplace: libretti

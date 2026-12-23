@@ -1,0 +1,13 @@
+{
+  "package": "libretto-sanity-savings-audit",
+  "version": "0.1.0",
+  "steps": [
+    { "id": "download", "run": "mkdir audit\ncd audit\ncurl -fsSLO https://github.com/InnestiDigital/libretto-sanity-savings-audit/releases/download/v0.1.0/libretto-sanity-savings-audit-0.1.0.tgz\ncurl -fsSLO https://github.com/InnestiDigital/libretto-sanity-savings-audit/releases/download/v0.1.0/SHA256SUMS\nshasum -a 256 -c SHA256SUMS\ntar xzf libretto-sanity-savings-audit-0.1.0.tgz", "expected": "expected/download.txt" },
+    { "id": "count", "run": "node audit/package/cli.mjs festival.ndjson", "expected": "expected/count.txt" },
+    { "id": "saving", "run": "node audit/package/cli.mjs festival.ndjson --seats 4 --hosting-usd 20 --domains 1 --billing annual --usd-per-eur 1.10", "expected": "expected/saving.txt" },
+    { "id": "increase", "run": "node audit/package/cli.mjs festival.ndjson --monthly-usd 20 --domains 3 --billing monthly --usd-per-eur 1.10", "expected": "expected/increase.txt" },
+    { "id": "arithmetic", "run": "node audit/package/cli.mjs festival.ndjson --seats 4 --hosting-usd 20 --domains 1 --billing annual --usd-per-eur 1.10 --json > audit/saving.json\nnode audit/package/cli.mjs festival.ndjson --monthly-usd 20 --domains 3 --billing monthly --usd-per-eur 1.10 --json > audit/increase.json\nnode arithmetic.mjs", "expected": "expected/arithmetic.txt" },
+    { "id": "incomplete", "run": "node audit/package/cli.mjs festival.ndjson --monthly-usd 20 --domains 3", "exit": 2, "expected": "expected/incomplete.txt" },
+    { "id": "clean", "run": "rm -rf audit" }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "name": "dry_run_ops",
+  "arguments": {
+    "siteId": "canto-practice-site",
+    "format": "libretto.batch",
+    "v": 1,
+    "requestId": "35eebcd9-5f56-863f-a2ed-bc8418d5f87a",
+    "expectedHead": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "baseRevisions": {
+      "log:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+    },
+    "operations": [
+      {
+        "name": "page.create",
+        "input": {
+          "pageId": "cc9a4900-1783-8c0a-a290-a3dff8082bfc",
+          "record": {
+            "pageType": "static",
+            "status": "draft",
+            "parentId": null,
+            "position": 2,
+            "slug": "serata-inaugurale",
+            "title": {
+              "it": "Serata inaugurale"
+            }
+          }
+        }
+      },
+      {
+        "name": "page.init",
+        "input": {
+          "pageId": "cc9a4900-1783-8c0a-a290-a3dff8082bfc",
+          "content": {
+            "tree": {
+              "format": "splash.tree",
+              "v": 4,
+              "root": "body0000",
+              "nodes": {
+                "body0000": {
+                  "kind": "frame",
+                  "as": "body",
+                  "children": [
+                    "main0000"
+                  ]
+                },
+                "main0000": {
+                  "kind": "frame",
+                  "as": "main",
+                  "children": [
+                    "head0000",
+                    "p0000000",
+                    "p0000001"
+                  ]
+                },
+                "head0000": {
+                  "kind": "text",
+                  "as": "h1",
+                  "text": "Serata inaugurale"
+                },
+                "p0000000": {
+                  "kind": "text",
+                  "as": "p",
+                  "text": "Il festival si apre il 13 giugno alle 21."
+                },
+                "p0000001": {
+                  "kind": "text",
+                  "as": "p",
+                  "text": "Quattro cori cantano nel cortile."
+                }
+              }
+            },
+            "timelines": {},
+            "states": {},
+            "head": {
+              "title": "Serata inaugurale",
+              "lang": "it"
+            }
+          }
+        }
+      },
+      {
+        "name": "page.create",
+        "input": {
+          "pageId": "0ef0b1f7-7ebe-8022-ab63-89c8e4d8642e",
+          "record": {
+            "pageType": "static",
+            "status": "draft",
+            "parentId": null,
+            "position": 3,
+            "slug": "prova-aperta",
+            "title": {
+              "it": "Prova aperta"
+            }
+          }
+        }
+      },
+      {
+        "name": "page.init",
+        "input": {
+          "pageId": "0ef0b1f7-7ebe-8022-ab63-89c8e4d8642e",
+          "content": {
+            "tree": {
+              "format": "splash.tree",
+              "v": 4,
+              "root": "body0000",
+              "nodes": {
+                "body0000": {
+                  "kind": "frame",
+                  "as": "body",
+                  "children": [
+                    "main0000"
+                  ]
+                },
+                "main0000": {
+                  "kind": "frame",
+                  "as": "main",
+                  "children": [
+                    "head0000",
+                    "p0000000"
+                  ]
+                },
+                "head0000": {
+                  "kind": "text",
+                  "as": "h1",
+                  "text": "Prova aperta"
+                },
+                "p0000000": {
+                  "kind": "text",
+                  "as": "p",
+                  "text": "Vieni a cantare con noi il 15 giugno."
+                }
+              }
+            },
+            "timelines": {},
+            "states": {},
+            "head": {
+              "title": "Prova aperta",
+              "lang": "it"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

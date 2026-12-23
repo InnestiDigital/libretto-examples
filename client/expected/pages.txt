@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Canto festival programme</title>
+<body>
+  <a href="programme.it.html" lang="it">Italiano</a>
+  <h1>Canto festival programme</h1>
+  <ul>
+    <li><strong>Opening night</strong> 12 June, 21:00 · Voices in the air</li>
+    <li><strong>Lagoon Choir</strong> 14 June, 19:30 · Songs from the lagoon</li>
+    <li><strong>Open rehearsal</strong> 15 June, 11:00 · Free entry</li>
+  </ul>
+</body>
+</html>
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Programma del festival Canto</title>
+<body>
+  <a href="programme.en.html" lang="en">English</a>
+  <h1>Programma del festival Canto</h1>
+  <ul>
+    <li><strong>Serata inaugurale</strong> 12 giugno, ore 21 · Voci in aria</li>
+    <li><strong>Coro della Laguna</strong> 14 giugno, ore 19.30 · Canti della laguna</li>
+    <li><strong>Prova aperta</strong> 15 giugno, ore 11 · Ingresso libero</li>
+  </ul>
+</body>
+</html>

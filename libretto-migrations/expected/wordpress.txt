@@ -1,0 +1,8 @@
+plans/wordpress.json · dry_run_ops · 2 pages
+  /opening-night-moves-to-13-june · draft
+    h1  Opening night moves to 13 June
+    p  The opening concert now takes place on 13 June at 21:00.
+    p  Tickets for 12 June remain valid – bring them along.
+  /how-to-get-there · draft
+    h1  How to get there
+    p  Take the vaporetto to the Arsenale stop.

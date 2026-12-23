@@ -1,0 +1,3 @@
+PASS  Node.js: 24.24.0 (requires >=18)
+PASS  LIBRETTO_URL: https://librettocms.com/api/mcp
+FAIL  LIBRETTO_MCP_TOKEN: missing — create one in Account › Agents and export LIBRETTO_MCP_TOKEN

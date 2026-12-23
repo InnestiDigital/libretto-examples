@@ -1,0 +1,18 @@
+{
+  "package": "create-librettocms",
+  "version": "0.1.1",
+  "steps": [
+    { "id": "look", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure", "expected": "expected/look.txt", "varies": true },
+    { "id": "preview", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure --client cursor", "expected": "expected/preview.txt" },
+    { "id": "apply", "run": "cd project\ncp .cursor/mcp.json .cursor/mcp.json.before\nnpx --yes create-librettocms@0.1.1 mcp configure --client cursor --apply\ncat .cursor/mcp.json", "expected": "expected/apply.txt" },
+    { "id": "repeat", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure --client cursor --apply\ngrep -c '\"libretto\"' .cursor/mcp.json", "expected": "expected/repeat.txt" },
+    { "id": "undo", "run": "cd project\nmv .cursor/mcp.json.before .cursor/mcp.json\ncat .cursor/mcp.json", "expected": "expected/undo.txt" },
+    { "id": "claude", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure --client claude --apply\ncat .mcp.json", "expected": "expected/claude.txt" },
+    { "id": "vscode", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure --client vscode --apply\ncat .vscode/mcp.json", "expected": "expected/vscode.txt" },
+    { "id": "codex", "run": "cd project\nnpx --yes create-librettocms@0.1.1 mcp configure --client codex --apply\ncat .codex/config.toml", "expected": "expected/codex.txt" },
+    { "id": "windsurf", "run": "mkdir -p practice-home\nHOME=\"$PWD/practice-home\" npx --yes create-librettocms@0.1.1 mcp configure --client windsurf --apply\ncat practice-home/.codeium/windsurf/mcp_config.json", "expected": "expected/windsurf.txt" },
+    { "id": "refused", "run": "cd project\ncp ../vscode-with-comment.json .vscode/mcp.json\nnpx --yes create-librettocms@0.1.1 mcp configure --client vscode --apply", "exit": 1, "expected": "expected/refused.txt" },
+    { "id": "fixed", "run": "cd project\nsed '/^ *\\/\\//d' ../vscode-with-comment.json > .vscode/mcp.json\nnpx --yes create-librettocms@0.1.1 mcp configure --client vscode --apply\ncat .vscode/mcp.json", "expected": "expected/fixed.txt" },
+    { "id": "clean", "run": "rm -rf project/.mcp.json project/.vscode project/.codex practice-home" }
+  ]
+}

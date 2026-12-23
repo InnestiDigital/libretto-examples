@@ -1,0 +1,8 @@
+plans/sanity.json · dry_run_ops · 2 pages
+  /serata-inaugurale · draft
+    h1  Serata inaugurale
+    p  Il festival si apre il 13 giugno alle 21.
+    p  Quattro cori cantano nel cortile.
+  /prova-aperta · draft
+    h1  Prova aperta
+    p  Vieni a cantare con noi il 15 giugno.

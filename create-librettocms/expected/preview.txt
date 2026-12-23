@@ -1,0 +1,2 @@
+Dry run /path/to/create-librettocms/project/.cursor/mcp.json
+Would add libretto at https://librettocms.com/api/mcp. Repeat with --apply to write.

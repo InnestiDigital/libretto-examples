@@ -1,0 +1,9 @@
+Target /path/to/create-librettocms/project/.cursor/mcp.json
+Added libretto. Open the client and sign in when prompted.
+{
+  "mcpServers": {"libretto":{"url":"https://librettocms.com/api/mcp"}, 
+    "box-office": {
+      "url": "https://box-office.example.test/mcp"
+    }
+  }
+}

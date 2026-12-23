@@ -1,0 +1,4 @@
+Target /path/to/create-librettocms/project/.codex/config.toml
+Added libretto. Open the client and sign in when prompted.
+[mcp_servers.libretto]
+url = "https://librettocms.com/api/mcp"

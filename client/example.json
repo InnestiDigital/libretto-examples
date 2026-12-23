@@ -1,0 +1,11 @@
+{
+  "package": "@librettocms/client",
+  "version": "0.2.1",
+  "steps": [
+    { "id": "install", "run": "npm ci --ignore-scripts --no-audit --no-fund\nnpm ls @librettocms/client | tail -n +2" },
+    { "id": "javascript", "run": "node programme.mjs", "expected": "expected/programme.txt" },
+    { "id": "typescript", "run": "npx tsc\nnode build/page.js\ncat programme.en.html programme.it.html", "expected": "expected/pages.txt" },
+    { "id": "wrong-id", "run": "node wrong-id.mjs", "expected": "expected/wrong-id.txt" },
+    { "id": "clean", "run": "rm -rf node_modules build programme.en.html programme.it.html" }
+  ]
+}

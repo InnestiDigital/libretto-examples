@@ -1,0 +1,9 @@
+{
+  // The ticket desk's own server
+  "servers": {
+    "box-office": {
+      "type": "http",
+      "url": "https://box-office.example.test/mcp"
+    }
+  }
+}

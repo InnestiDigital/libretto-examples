@@ -1,0 +1,2 @@
+FAIL canto-poster.pdf (FOGRA51)
+pdfx.outputIntent  OutputConditionIdentifier "FOGRA39" does not match profile "FOGRA51"

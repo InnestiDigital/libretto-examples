@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "box-office": {
+      "url": "https://box-office.example.test/mcp"
+    }
+  }
+}

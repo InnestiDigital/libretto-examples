@@ -1,0 +1,5 @@
+plans/wordpress-xml.json · dry_run_ops · 1 page
+  /volunteers-wanted · draft
+    h1  Volunteers wanted
+    p  Help us welcome the choirs.
+    p  Write to the box office by 1 June.

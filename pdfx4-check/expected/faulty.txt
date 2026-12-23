@@ -1,0 +1,3 @@
+FAIL canto-poster-faulty.pdf (FOGRA39)
+pdfx.xmpMetadata  The metadata stream contains a character forbidden by XML 1.0
+pdfx.pageBoxes  page must define nested TrimBox <= BleedBox <= MediaBox

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 41,
+    "type": "post",
+    "status": "publish",
+    "slug": "opening-night-moves-to-13-june",
+    "title": { "rendered": "Opening night moves to 13&nbsp;June" },
+    "content": {
+      "protected": false,
+      "rendered": "<p>The opening concert now takes place on 13 June at 21:00.</p>\n<p>Tickets for 12 June remain valid &#8211; bring them along.</p>"
+    }
+  },
+  {
+    "id": 42,
+    "type": "page",
+    "parent": 0,
+    "status": "publish",
+    "slug": "how-to-get-there",
+    "title": { "rendered": "How to get there" },
+    "content": { "protected": false, "rendered": "<p>Take the vaporetto to the Arsenale stop.</p>" }
+  }
+]

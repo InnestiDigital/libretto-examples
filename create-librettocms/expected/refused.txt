@@ -1,0 +1,2 @@
+Target /path/to/create-librettocms/project/.vscode/mcp.json
+Cannot configure. Check arguments, permissions, file format and existing server names. See --help.

@@ -1,0 +1,8 @@
+plans/webflow.json · dry_run_ops · 2 pages
+  /lagoon-choir · draft
+    h1  Lagoon Choir
+    p  Forty voices from the islands.
+    p  They sing "Barcarola" without instruments.
+  /coro-aurora · draft
+    h1  Coro Aurora, Trieste
+    p  A youth choir founded by two music teachers.

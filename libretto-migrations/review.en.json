@@ -1,0 +1,17 @@
+{
+  "siteId": "canto-practice-site",
+  "locale": "en",
+  "revision": 1,
+  "baseRevisions": {
+    "log:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": 1
+  },
+  "pageIds": [
+    "11111111-1111-4111-8111-111111111111",
+    "22222222-2222-4222-8222-222222222222"
+  ],
+  "pages": [
+    { "id": "11111111-1111-4111-8111-111111111111", "home": true, "path": "/", "position": 0, "parentId": null },
+    { "id": "22222222-2222-4222-8222-222222222222", "home": false, "path": "/programme", "position": 1, "parentId": null }
+  ],
+  "canvasIds": []
+}

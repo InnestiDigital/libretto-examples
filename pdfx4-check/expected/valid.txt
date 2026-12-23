@@ -1,0 +1,1 @@
+PASS canto-poster.pdf (FOGRA39)

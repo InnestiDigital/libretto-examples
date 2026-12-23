@@ -1,0 +1,6 @@
+Dry run. Add libretto at https://librettocms.com/api/mcp with --client NAME.
+claude detected  ./.mcp.json
+cursor not detected  ./.cursor/mcp.json
+vscode not detected  ./.vscode/mcp.json
+codex not detected  ./.codex/config.toml
+windsurf not detected  ~/.codeium/windsurf/mcp_config.json

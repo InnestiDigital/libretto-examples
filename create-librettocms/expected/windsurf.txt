@@ -1,0 +1,9 @@
+Target /path/to/create-librettocms/practice-home/.codeium/windsurf/mcp_config.json
+Added libretto. Open the client and sign in when prompted.
+{
+  "mcpServers": {
+    "libretto": {
+      "serverUrl": "https://librettocms.com/api/mcp"
+    }
+  }
+}

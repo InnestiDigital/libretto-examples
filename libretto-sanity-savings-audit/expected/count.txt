@@ -1,0 +1,23 @@
+Libretto · Offline dataset audit
+
+  Export records             8
+  Excluded assets            1
+  Excluded internal records  0
+
+  Published                  4  (425 bytes)
+  Drafts                     2  (201 bytes)
+    With a published copy    1
+    Without a published copy 1
+  Release versions           1  (120 bytes)
+  Distinct documents         5
+  With multiple copies       2  (2 extra copies)
+  Drafts per 100 published   50
+
+  Dataset path/type pairs    12
+  Without underscore fields  10
+
+To compare annual costs use --interactive or supply --monthly-usd, --domains and --usd-per-eur.
+
+Counts describe one export. Only documents present in this file can be paired.
+Attribute estimates include arrays, objects and null. Each path and JSON type counts once.
+Excluded records and attribute estimates may differ from the vendor dashboard.

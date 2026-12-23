@@ -1,0 +1,36 @@
+Libretto · Offline dataset audit
+
+  Export records             8
+  Excluded assets            1
+  Excluded internal records  0
+
+  Published                  4  (425 bytes)
+  Drafts                     2  (201 bytes)
+    With a published copy    1
+    Without a published copy 1
+  Release versions           1  (120 bytes)
+  Distinct documents         5
+  With multiple copies       2  (2 extra copies)
+  Drafts per 100 published   50
+
+  Dataset path/type pairs    12
+  Without underscore fields  10
+
+Annual comparison · USD 1.10 per EUR
+  Current bill · $20.00 / month · $240.00 / year
+    Per month · invoice $20.00
+  Libretto Studio Roster Pack · monthly billing · 3 custom domain(s)
+    Per year · subscription €1788.00 · extra domains €0.00 · ai €0.00
+    Total · €1788.00 / year · $1966.80 / year
+
+  Estimated annual increase    $1726.80
+
+  Inputs · --monthly-usd 20.00 --usd-per-eur 1.10 --domains 3 --billing monthly --ai-eur 0.00
+
+Counts describe one export. Only documents present in this file can be paired.
+Attribute estimates include arrays, objects and null. Each path and JSON type counts once.
+Excluded records and attribute estimates may differ from the vendor dashboard.
+Rate table checked 2026-12-21. Confirm current prices before making a decision.
+Prices use your inputs and a constant exchange rate. Counts never trigger charges.
+Check plan fit, taxes, hosting, usage, discounts and migration costs before deciding.
+A free source plan may suffice. Use the invoice option to model it.

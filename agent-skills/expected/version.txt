@@ -1,0 +1,7 @@
+libretto-admin-browser 09cd141
+libretto-design-system 09cd141
+libretto-editing 09cd141
+libretto-publish 09cd141
+libretto-report-issue 09cd141
+libretto-site-brief 09cd141
+libretto-visual-check 09cd141

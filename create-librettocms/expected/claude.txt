@@ -1,0 +1,10 @@
+Target /path/to/create-librettocms/project/.mcp.json
+Added libretto. Open the client and sign in when prompted.
+{
+  "mcpServers": {
+    "libretto": {
+      "type": "http",
+      "url": "https://librettocms.com/api/mcp"
+    }
+  }
+}
