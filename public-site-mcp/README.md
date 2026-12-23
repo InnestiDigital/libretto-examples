@@ -4,7 +4,7 @@ A visitor's agent asks when the box office opens, gets the answer and names the 
 
 - **For**: public information that people ask assistants about: opening hours, programmes, guides.
 - **Skip it if**: the content is private, or a normal website is enough. To let an agent edit, use the [authoring server](../hosted-mcp/).
-- **You need**: Node.js 22.13 or later and a published site that search engines may index. Limited availability: no public site has it on today. Markdown works for any published article that opts in.
+- **You need**: Node.js 22.13 or later and a published site that search engines may index. It is off until the site's owner ticks **Let AI agents read public pages through MCP** in **Settings › Search and sharing** and publishes. Markdown works for any published article that opts in.
 - **Tested with**: a Libretto installation for tests. Make the test site as the [hosted MCP example](../hosted-mcp/#before-you-start) says.
 
 <!-- step:install -->
