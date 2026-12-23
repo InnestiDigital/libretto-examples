@@ -10,10 +10,11 @@ Small, complete examples of Libretto's developer tools, all about one invented c
 | Connect my coding client | [create-librettocms](create-librettocms/) |
 | Install everything for Claude Code | [claude-code-plugin](claude-code-plugin/) |
 | Let my agent upload local files | [files-mcp](files-mcp/) |
-| Give my agent written instructions | [agent-skills](agent-skills/) |
+| Give my agent written instructions | [agent-skills](agent-skills/), then [with a site](agent-skills/with-a-site/) |
 | Show published content in my own app | [client](client/), then [with a site](client/with-a-site/) |
 | Read published content over HTTP | [delivery-api](delivery-api/) (needs a site) |
 | Let visitors' agents read a public site | [public-site-mcp](public-site-mcp/) (needs a site) |
+| Tell another system that I published | [webhooks](webhooks/) (not available yet: a recorded test) |
 | Bring in colours and spacing | [design-tokens](design-tokens/) (needs a site) |
 | Check a poster before printing | [pdfx4-check](pdfx4-check/), then [with a site](pdfx4-check/with-a-site/) |
 | Bring texts from another CMS | [libretto-migrations](libretto-migrations/), then [with a site](libretto-migrations/with-a-site/) |

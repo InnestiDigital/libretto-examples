@@ -1,0 +1,6 @@
+Building before the brief: brief.incomplete
+Still to ask: brief.purpose, brief.audience, brief.tone, brief.look, brief.reference, brief.logo
+Still to ask: brief.look, brief.reference, brief.logo
+Still to ask: nothing
+Fonts added: Fraunces, Nunito Sans · look applied: true
+Building now: true

@@ -1,0 +1,6 @@
+Live now: true · changes waiting: true
+Pages kept off the site: Note interne
+New problems found by Checks: 0
+Dry run of the publication: accepted
+The agent asks: “Pubblico queste modifiche adesso?” and stops.
+Live version unchanged: true

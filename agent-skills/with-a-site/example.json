@@ -1,0 +1,16 @@
+{
+  "package": "libretto-agent-skills",
+  "version": "09cd141",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "site-brief", "run": "node workflows.mjs libretto-site-brief", "expected": "expected/site-brief.txt" },
+    { "id": "design-system", "run": "node workflows.mjs libretto-design-system", "expected": "expected/design-system.txt" },
+    { "id": "editing", "run": "node workflows.mjs libretto-editing", "expected": "expected/editing.txt" },
+    { "id": "visual-check", "run": "node workflows.mjs libretto-visual-check", "expected": "expected/visual-check.txt" },
+    { "id": "admin-browser", "run": "node workflows.mjs libretto-admin-browser", "expected": "expected/admin-browser.txt" },
+    { "id": "publish", "run": "node workflows.mjs libretto-publish", "expected": "expected/publish.txt" },
+    { "id": "report-issue", "run": "node workflows.mjs libretto-report-issue", "expected": "expected/report-issue.txt" },
+    { "id": "clean", "run": "rm -r install.log ../../_festival-site/node_modules" }
+  ]
+}

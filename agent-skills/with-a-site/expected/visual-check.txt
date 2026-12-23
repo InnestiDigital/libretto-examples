@@ -1,0 +1,4 @@
+desktop 1440 px · picture changed: true
+mobile 390 px · picture changed: true
+Accessibility problems on a phone: 0
+Undone, same pictures as before: true

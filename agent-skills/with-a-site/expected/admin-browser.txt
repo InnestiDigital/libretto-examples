@@ -1,0 +1,3 @@
+The agent is refused: operation_forbidden · place: settings.email
+Same link as in the site’s own list: true
+Opened: Settings · Canto · Libretto

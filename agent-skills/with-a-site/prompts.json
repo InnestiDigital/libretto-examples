@@ -1,0 +1,37 @@
+{
+  "libretto-site-brief": {
+    "start": { "en": "A new, empty site: Coro Laguna.", "it": "Un sito nuovo e vuoto: Coro Laguna." },
+    "prompt": { "en": "Help me start the site of the Coro Laguna choir. Ask me what you need first.", "it": "Aiutami a iniziare il sito del Coro Laguna. Prima chiedimi quello che ti serve." },
+    "result": { "en": "The answers are in Settings › Brief and the site has the look you chose.", "it": "Le risposte sono in Impostazioni › Brief e il sito ha lo stile che hai scelto." }
+  },
+  "libretto-design-system": {
+    "start": { "en": "Canto, published, with its main colour almost black.", "it": "Canto, pubblicato, con il colore principale quasi nero." },
+    "prompt": { "en": "Make the main colour of the Canto site the green of the poster, #126b46, everywhere. Check that texts stay readable.", "it": "Usa il verde del manifesto, #126b46, come colore principale in tutto il sito Canto. Controlla che i testi restino leggibili." },
+    "result": { "en": "The colour changes once, in Design, and the contrast check finds nothing new.", "it": "Il colore cambia una volta sola, in Design, e il controllo del contrasto non trova niente di nuovo." }
+  },
+  "libretto-editing": {
+    "start": { "en": "Canto, with opening night on 12 June.", "it": "Canto, con la serata inaugurale il 12 giugno." },
+    "prompt": { "en": "Move opening night to 13 June on the home page, in both languages, and in the programme. Leave it in the draft.", "it": "Sposta la serata inaugurale al 13 giugno nella home, nelle due lingue, e nel programma. Lascia tutto in bozza." },
+    "result": { "en": "One step in History changes the three dates. Visitors still read 12 June.", "it": "Un solo passaggio nella Cronologia cambia le tre date. Chi visita il sito legge ancora 12 giugno." }
+  },
+  "libretto-visual-check": {
+    "start": { "en": "Canto, before a longer title.", "it": "Canto, prima di un titolo più lungo." },
+    "prompt": { "en": "Change the home title to “Canto, voices in the air” and show me before and after, on a phone and on a computer.", "it": "Cambia il titolo della home in “Canto, voci in aria” e mostrami prima e dopo, su telefono e computer." },
+    "result": { "en": "Four pictures, and a note on what changed.", "it": "Quattro immagini e una nota su cosa è cambiato." }
+  },
+  "libretto-admin-browser": {
+    "start": { "en": "Canto. The agent may not change the email settings.", "it": "Canto. L’agente non può cambiare le impostazioni email." },
+    "prompt": { "en": "Set up the email of the Canto site.", "it": "Configura l’email del sito Canto." },
+    "result": { "en": "The agent explains that this is yours to do and opens Settings › Email.", "it": "L’agente spiega che spetta a te e apre Impostazioni › Email." }
+  },
+  "libretto-publish": {
+    "start": { "en": "Canto, with one change waiting in the draft.", "it": "Canto, con una modifica in attesa nella bozza." },
+    "prompt": { "en": "Is the Canto site ready to publish? Tell me what would go live and wait for my go.", "it": "Il sito Canto è pronto per la pubblicazione? Dimmi cosa andrebbe online e aspetta il mio via." },
+    "result": { "en": "A list of what would go live and a question. Nothing is published.", "it": "Un elenco di cosa andrebbe online e una domanda. Non viene pubblicato niente." }
+  },
+  "libretto-report-issue": {
+    "start": { "en": "Canto, on a test installation.", "it": "Canto, su un’installazione di prova." },
+    "prompt": { "en": "The preview shows an old date. Report it to the Libretto team, after I have read the text.", "it": "L’anteprima mostra una data vecchia. Segnalalo al team di Libretto, dopo che ho letto il testo." },
+    "result": { "en": "One report in Account › Reports, with steps, what you expected and what happened.", "it": "Una segnalazione in Account › Segnalazioni, con i passaggi, cosa ti aspettavi e cosa è successo." }
+  }
+}

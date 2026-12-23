@@ -1,0 +1,11 @@
+A forged request: 401
+Destination: active
+A publication
+  publish: done once
+  publish, same ID again: nothing more to do
+  Rebuilds: 1
+A question in the form
+  form.submit: done once
+  It says only: id, occurredAt, schemaVersion, siteId, type
+  Holds the question: false · seconds in its time: 0
+Destinations left: 0

@@ -10,10 +10,11 @@ Esempi piccoli e completi degli strumenti di Libretto per chi sviluppa, tutti su
 | Collegare il mio client | [create-librettocms](create-librettocms/README.it.md) |
 | Installare tutto per Claude Code | [claude-code-plugin](claude-code-plugin/README.it.md) |
 | Far caricare al mio agente i file del computer | [files-mcp](files-mcp/README.it.md) |
-| Dare istruzioni scritte al mio agente | [agent-skills](agent-skills/README.it.md) |
+| Dare istruzioni scritte al mio agente | [agent-skills](agent-skills/README.it.md), poi [con un sito](agent-skills/with-a-site/README.it.md) |
 | Mostrare i contenuti pubblicati nella mia app | [client](client/README.it.md), poi [con un sito](client/with-a-site/README.it.md) |
 | Leggere i contenuti pubblicati via HTTP | [delivery-api](delivery-api/README.it.md) (serve un sito) |
 | Far leggere un sito pubblico agli agenti di chi lo visita | [public-site-mcp](public-site-mcp/README.it.md) (serve un sito) |
+| Avvisare un altro sistema quando pubblico | [webhooks](webhooks/README.it.md) (non ancora disponibile: una prova registrata) |
 | Importare colori e spaziature | [design-tokens](design-tokens/README.it.md) (serve un sito) |
 | Controllare un manifesto prima della stampa | [pdfx4-check](pdfx4-check/README.it.md), poi [con un sito](pdfx4-check/with-a-site/README.it.md) |
 | Portare i testi da un altro CMS | [libretto-migrations](libretto-migrations/README.it.md), poi [con un sito](libretto-migrations/with-a-site/README.it.md) |

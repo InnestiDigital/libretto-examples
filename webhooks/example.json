@@ -1,0 +1,9 @@
+{
+  "package": "Webhooks",
+  "needs": "site",
+  "steps": [
+    { "id": "install", "run": "npm ci --prefix ../_festival-site --ignore-scripts --no-audit --no-fund > install.log" },
+    { "id": "receive", "run": "node try.mjs", "expected": "expected/receive.txt" },
+    { "id": "clean", "run": "rm -r install.log ../_festival-site/node_modules" }
+  ]
+}
