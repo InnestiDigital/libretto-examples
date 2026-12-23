@@ -19,7 +19,7 @@ If you edit your site in Libretto and are happy with that, you need none of thes
 
 ## Check them all
 
-You need Node.js 22.20 or later, git, Python 3 and `curl`, on macOS or Linux, and a network connection for the downloads.
+You need Node.js 22.20 or later, git, Python 3 and `curl`, and a network connection for the downloads. Tested on Linux; not yet on macOS.
 
 ```sh
 node verify.mjs

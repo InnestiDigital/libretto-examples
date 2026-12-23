@@ -19,7 +19,7 @@ Se modifichi il tuo sito in Libretto e ti trovi bene, non ti serve nessuno di qu
 
 ## Controllali tutti
 
-Servono Node.js 22.20 o successivo, git, Python 3 e `curl`, su macOS o Linux, e una connessione per i download.
+Servono Node.js 22.20 o successivo, git, Python 3 e `curl`, e una connessione di rete per scaricare i pacchetti. Verificato su Linux, non ancora su macOS.
 
 ```sh
 node verify.mjs
